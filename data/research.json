@@ -1,6 +1,25 @@
 [
     {
         "category": "preprint",
+        "image": "img/icon_integral.png",
+        "imageAlt": "Integral persistence",
+        "imageHref": "https://arxiv.org/abs/2611.35324",
+        "title": "Computing Integral Persistence Efficiently",
+        "authors": "T. Dey, R. Tinarrage",
+        "venue": "",
+        "links": [
+            {
+                "kind": "arXiv",
+                "href": "https://arxiv.org/abs/2611.35324"
+            },
+            {
+                "kind": "code",
+                "href": "https://github.com/raphaeltinarrage/integral-persistence"
+            }
+        ]
+    },
+    {
+        "category": "preprint",
         "image": "img/icon_delaunay.gif",
         "imageAlt": "Delaunay refinement",
         "imageHref": "https://arxiv.org/abs/2606.25854",
