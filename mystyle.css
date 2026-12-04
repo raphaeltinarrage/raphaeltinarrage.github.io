@@ -215,6 +215,10 @@ h3 {
   align-items: start;
 }
 
+#research .list-row {
+  align-items: center;
+}
+
 .list-left {
   white-space: nowrap;
 }
@@ -247,8 +251,11 @@ h3 {
 /* Research */
 
 #research .list-left {
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: 4rem;
+  margin-inline: auto;
   border-radius: .4rem;
   display: block;
 }
