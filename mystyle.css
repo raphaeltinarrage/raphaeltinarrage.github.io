@@ -266,6 +266,72 @@ h3 {
   }
 }
 
+/* Research -- Overview*/
+
+.overview-map {
+  max-width: var(--full-width, 960px);
+  margin: 1rem auto;
+}
+
+.overview-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overview-map text {
+  text-anchor: middle;
+  font-family: inherit;
+  font-style: normal;
+  fill: black;
+}
+
+.overview-map .overview-node rect {
+  fill: #f0f0f0;
+  stroke: none;
+  rx: 10px;
+
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(1.05, 1.12);
+}
+
+.overview-map .overview-node text {
+  font-size: 17px;
+}
+
+.overview-map .overview-arrow {
+  stroke: black;
+  stroke-width: 1.5;
+  marker-end: url(#overview-arrowhead);
+}
+
+.overview-map .overview-theme {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.overview-map .overview-papers {
+  font-size: 16px;
+}
+
+.overview-map a,
+.overview-map a:hover {
+  fill: LinkText;
+  text-decoration: none;
+}
+
+.overview-map a:focus-visible {
+  outline: 1px solid LinkText;
+  outline-offset: 2px;
+}
+
+@media (max-width: 700px) {
+  .overview-map {
+    display: none;
+  }
+}
+
 /* Teaching */
 
 .teaching-details {

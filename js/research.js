@@ -19,6 +19,9 @@
     }
 
     function renderItem(p) {
+        const arxiv = p.links?.find(link => link.kind === "arXiv");
+        const number = arxiv?.href.match(/\/abs\/(\d{4}\.\d{4,5})/)?.[1];
+        const id = number ? ` id="paper-${number}"` : "";
         const img = p.image
             ? `
       <a href="${p.imageHref ?? "#"}" target="_blank" rel="noopener noreferrer">
@@ -34,7 +37,7 @@
         const noteInline = p.note ? ` <span class="pub-note">(${p.note})</span>` : "";
 
         return `
-    <li class="list-row">
+    <li class="list-row"${id}>
       <div class="pub-left">${img}</div>
       <div class="pub-mid">
         <div class="pub-title">${titleHtml}${noteInline}</div>
@@ -64,6 +67,13 @@
                 if (!ul) continue;
                 ul.innerHTML = grouped[cat].map(renderItem).join("");
             }
+
+            // All publication targets now exist.
+            const targetId = window.location.hash.slice(1);
+            if (targetId.startsWith("paper-")) {
+                document.getElementById(targetId)?.scrollIntoView();
+            }
+
         } catch (e) {
             console.error(e);
             for (const ul of Object.values(targets)) {

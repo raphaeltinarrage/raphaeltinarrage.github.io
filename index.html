@@ -122,15 +122,70 @@
         <section id="research">
             <h2> Research </h2>
 
-            <!-- Short presentation -->
+            <!-- Overview -->
+            <h3 id="overview">Overview</h3>
+
+            <!-- Overview: Short presentation -->
             <p style="text-align: justify;">
-                My work revolves around <b>Topological Data Analysis</b>, spanning <b>topological inference</b>
-                (invariants beyond homology, varifolds, Lie symmetries)
-                and <b>combinatorial topology</b> (simplicial approximation, classifying spaces, quantitative simplicial
-                homotopy),
-                with <b>applications</b> to medical imaging, (equivariant) neural networks, large/dynamic graphs,
-                mesh generation, and natural language processing.
+                My work revolves around <b>Topological Data Analysis</b>, combining ideas from algebraic topology and
+                computational geometry.
+                It spans <b>topological inference</b> (invariants beyond homology, varifolds, Lie symmetries) and
+                <b>combinatorial topology</b> (simplicial approximation, classifying spaces, quantitative
+                homotopy), with <b>applications</b> to medical imaging, neural networks, dynamic
+                graphs, mesh generation, and natural language processing.
             </p>
+
+            <!-- Overview: Diagram -->
+            <figure class="overview-map" aria-label="Research overview">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="group"
+                    aria-labelledby="overview-map-title">
+                    <title id="overview-map-title">Research overview</title>
+                    <defs>
+                        <marker id="overview-arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9"
+                            markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+                            <path d="M0 0 L10 5 L0 10 Z" fill="black" />
+                        </marker>
+                    </defs>
+
+                    <g class="overview-node">
+                        <rect x="372" y="8" width="216" height="34" />
+                        <text x="480" y="31">Topological Data Analysis</text>
+                        <rect x="12" y="212" width="172" height="34" />
+                        <text x="98" y="235">Algebraic Topology</text>
+                        <rect x="754" y="212" width="194" height="34" />
+                        <text x="851" y="235">Computational Geometry</text>
+                    </g>
+
+                    <g transform="translate(72 212) rotate(-23.582)" role="group" aria-label="AT to TDA">
+                        <line class="overview-arrow" x1="5.1" x2="407.34" />
+                        <text class="overview-theme" x="206" y="-10">Persistent topological invariants</text>
+                        <text class="overview-papers" x="206" y="20">
+                            <a href="#paper-2005.12543">Characteristic classes</a>
+                            | <a href="#paper-2611.35324">Integral homology</a>
+                        </text>
+                    </g>
+
+                    <g transform="translate(184 229)" role="group" aria-label="AT to CG">
+                        <line class="overview-arrow" x1="4.3" x2="561" />
+                        <text class="overview-theme" x="283" y="-10">Effective simplicial models</text>
+                        <text class="overview-papers" x="283" y="20">
+                            <a href="#paper-2112.07573">Simplicial approximation</a>
+                            | <a href="#paper-2606.25854">Delaunay-based</a> and <a
+                                href="#paper-2612.04742">CFK-based</a> refinements
+                        </text>
+                    </g>
+
+                    <g transform="translate(510 47) rotate(23.582)" role="group" aria-label="CG to TDA">
+                        <line class="overview-arrow" x1="407.34" x2="5.1" />
+                        <text class="overview-theme" x="206" y="-10">Robust reconstruction from samples</text>
+                        <text class="overview-papers" x="206" y="20">
+                            <a href="#paper-1811.04757">DTM filtrations</a>
+                            | <a href="#paper-1912.03033">Self-intersections</a>
+                            | <a href="#paper-2309.03086">Lie orbits</a>
+                        </text>
+                    </g>
+                </svg>
+            </figure>
 
             <!-- Journal articles -->
             <h3 id="research_articles">Journal articles</h3>

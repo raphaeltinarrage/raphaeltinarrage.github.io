@@ -53,6 +53,21 @@
         ]
     },
     {
+        "category": "preprint",
+        "image": "img/icon_isomanifold.png",
+        "imageAlt": "Isomanifold stuffing",
+        "imageHref": "https://arxiv.org/abs/2612.06630",
+        "title": "A Barycentric-Refinement-Based Isomanifold Stuffing Strategy for Domains with Smooth Boundaries",
+        "authors": "J. I. Parks, R. Tinarrage, D. M. Williams",
+        "venue": "",
+        "links": [
+            {
+                "kind": "arXiv",
+                "href": "https://arxiv.org/abs/2612.06630"
+            }
+        ]
+    },
+    {
         "category": "journal",
         "image": "img/icon_segmentation.png",
         "imageAlt": "Train-free segmentation",
