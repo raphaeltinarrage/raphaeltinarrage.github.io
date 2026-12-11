@@ -4,13 +4,17 @@
         "image": "img/icon_delaunay.gif",
         "imageAlt": "Delaunay refinement",
         "imageHref": "https://arxiv.org/abs/2606.25854",
-        "title": "Sharp approximate Carathéodory theorem and application  to iterated Delaunay refinement",
+        "title": "Sharp approximate Carathéodory theorem and application to iterated Delaunay refinement",
         "authors": "R. Tinarrage",
         "venue": "",
         "links": [
             {
                 "kind": "arXiv",
                 "href": "https://arxiv.org/abs/2606.25854"
+            },
+            {
+                "kind": "Lean",
+                "href": "https://github.com/google-deepmind/formal-papers-2026/tree/main/arxiv/2606.25854"
             }
         ]
     },
@@ -64,6 +68,21 @@
             {
                 "kind": "arXiv",
                 "href": "https://arxiv.org/abs/2612.06630"
+            }
+        ]
+    },
+    {
+        "category": "preprint",
+        "image": "img/icon_pants.png",
+        "imageAlt": "Pants decompositions",
+        "imageHref": "https://arxiv.org/abs/2612.16880",
+        "title": "Universal Families of Curves and Shortest Path Embeddings on Surfaces",
+        "authors": "M. Bin, N. Fuladi, A. de Mesmay, R. Tinarrage",
+        "venue": "",
+        "links": [
+            {
+                "kind": "arXiv",
+                "href": "https://arxiv.org/abs/2612.16880"
             }
         ]
     },
